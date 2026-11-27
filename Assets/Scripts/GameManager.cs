@@ -9,10 +9,16 @@ public class GameManager : MonoBehaviour
     public Movement Player;
 
     public static GameManager Instance;
+    public GameObject gameOverPanel;
 
 
     void Start()
     {
+        Time.timeScale = 1;
+        if(gameOverPanel != null)
+        {
+            gameOverPanel.SetActive(false);
+        }
         if (Instance == null)
         {
             Instance = this;
@@ -35,6 +41,11 @@ public class GameManager : MonoBehaviour
     public void GameOver()
     {
         print("you died lol");
-        SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+        if (gameOverPanel != null)
+        {
+            gameOverPanel.SetActive(true);
+             Time.timeScale = 0;
+        }
+        //SceneManager.LoadScene(SceneManager.GetActiveScene().name);
     }
 }

@@ -9,7 +9,7 @@ public class LevelSelector : MonoBehaviour
 {
     [Header("UI Setup")]
     public Button[] levelButtons;
-
+    public int levelBuildingIndexOffset;
     void Start()
     {
         foreach (var lButton in levelButtons)
@@ -18,8 +18,8 @@ public class LevelSelector : MonoBehaviour
         }
 
         int levelReached = PlayerPrefs.GetInt("levelReached", 1);
-        levelReached = levelReached - 7;
-        for (int i = 0; i < levelReached && i < levelButtons.Length; i++)
+        levelReached = levelReached - levelBuildingIndexOffset;
+        for (int i = 0; i <= levelReached && i < levelButtons.Length; i++)
         {
             levelButtons[i].interactable = true;
         }

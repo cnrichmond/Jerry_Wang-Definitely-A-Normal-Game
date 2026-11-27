@@ -2,12 +2,14 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using TMPro;
+using UnityEngine.UI;
 
 public class Teleport : MonoBehaviour
 {
    [SerializeField]private int currentBuildIndexNumber;
    [SerializeField]private int nextBuildIndexNumber;
-    public SpeedrunTimer speedRun;
+  
     public void CompleteLevel(int currentLevelBuildIndex)
     {
         int levelReached = 0;
@@ -22,22 +24,27 @@ public class Teleport : MonoBehaviour
             PlayerPrefs.SetInt("levelReached", currentLevelBuildIndex + 1);
             PlayerPrefs.Save();
         }
-        if (speedRun != null)
-        {
-            if (!PlayerPrefs.HasKey("SpeedRunBestTime"))
-            {
-                PlayerPrefs.SetFloat("SpeedRunBestTime", speedRun.currentTime);
-            }
-            else if (speedRun.currentTime < PlayerPrefs.GetFloat("SpeedRunBestTime"))
-            {
-                PlayerPrefs.SetFloat("SpeedRunBestTime", speedRun.currentTime);
-            }
-        }
+      
     }
    
     // Start is called before the first frame update
     void Start()
     {
+        Text[] texts = FindObjectsByType<Text>(FindObjectsSortMode.None);
+        for (int i = 0; i < texts.Length; i++) {
+            Text text = texts[i];
+            if (text)
+            {
+                if (false)
+                {
+                    text.font.characterInfo = null;
+                }
+
+                text.font.RequestCharactersInTexture(text.text, text.fontSize, text.fontStyle);
+                text.FontTextureChanged();
+            }
+        }
+        
         currentBuildIndexNumber = SceneManager.GetActiveScene().buildIndex;
         nextBuildIndexNumber = currentBuildIndexNumber + 1;
         PlayerPrefs.Save();
@@ -50,7 +57,7 @@ public class Teleport : MonoBehaviour
 
     private void OnCollisionEnter2D(Collision2D collision)
     {
-        if (collision.gameObject.tag == "Player")
+        if (collision.gameObject.CompareTag("Player"))
         {
             CompleteLevel(nextBuildIndexNumber);
             SceneManager.LoadScene(nextBuildIndexNumber);

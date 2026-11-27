@@ -485,6 +485,10 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3059968243600722558, guid: e3933772235bdb140b4d53d1cb651b1f, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 3059968243600722558, guid: e3933772235bdb140b4d53d1cb651b1f, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 841660360}
@@ -493,24 +497,56 @@ PrefabInstance:
       value: OnMouseDown
       objectReference: {fileID: 0}
     - target: {fileID: 6987175147474059354, guid: e3933772235bdb140b4d53d1cb651b1f, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 6987175147474059354, guid: e3933772235bdb140b4d53d1cb651b1f, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 841660361}
+      objectReference: {fileID: 841660360}
     - target: {fileID: 6987175147474059354, guid: e3933772235bdb140b4d53d1cb651b1f, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
       value: OnMouseDown
       objectReference: {fileID: 0}
     - target: {fileID: 6987175147474059354, guid: e3933772235bdb140b4d53d1cb651b1f, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: Level7, Assembly-CSharp
+      value: MainMenu, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 6987175147474059354, guid: e3933772235bdb140b4d53d1cb651b1f, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_IntArgument
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 7201402311450781619, guid: e3933772235bdb140b4d53d1cb651b1f, type: 3}
+      propertyPath: m_text
+      value: You Died LOL!!!!! Click The Restart Button To Try Again
+      objectReference: {fileID: 0}
+    - target: {fileID: 7201402311450781619, guid: e3933772235bdb140b4d53d1cb651b1f, type: 3}
+      propertyPath: m_fontSize
+      value: 41
+      objectReference: {fileID: 0}
+    - target: {fileID: 7201402311450781619, guid: e3933772235bdb140b4d53d1cb651b1f, type: 3}
+      propertyPath: m_fontSizeBase
+      value: 41
+      objectReference: {fileID: 0}
+    - target: {fileID: 7320166884298331868, guid: e3933772235bdb140b4d53d1cb651b1f, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 7320166884298331868, guid: e3933772235bdb140b4d53d1cb651b1f, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 841660362}
+      objectReference: {fileID: 841660360}
     - target: {fileID: 7320166884298331868, guid: e3933772235bdb140b4d53d1cb651b1f, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
       value: OnMouseDown
+      objectReference: {fileID: 0}
+    - target: {fileID: 7320166884298331868, guid: e3933772235bdb140b4d53d1cb651b1f, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: MainMenu, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 7320166884298331868, guid: e3933772235bdb140b4d53d1cb651b1f, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_IntArgument
+      value: 17
       objectReference: {fileID: 0}
     - target: {fileID: 7700744116911330328, guid: e3933772235bdb140b4d53d1cb651b1f, type: 3}
       propertyPath: m_Name
@@ -521,6 +557,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: e3933772235bdb140b4d53d1cb651b1f, type: 3}
+--- !u!1 &80250479 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6761548660985441216, guid: e3933772235bdb140b4d53d1cb651b1f, type: 3}
+  m_PrefabInstance: {fileID: 80250478}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &89645523
 GameObject:
   m_ObjectHideFlags: 0
@@ -3129,6 +3170,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   Player: {fileID: 1462656906}
+  gameOverPanel: {fileID: 80250479}
 --- !u!4 &526117801
 Transform:
   m_ObjectHideFlags: 0

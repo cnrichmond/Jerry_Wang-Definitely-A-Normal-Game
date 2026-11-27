@@ -6,15 +6,6 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/Settings.unity
-    guid: ef3dddb94a340f24eb1b31585b24fbef
-  - enabled: 1
-    path: Assets/Scenes/Level Selection.unity
-    guid: 55c707bda8ef5f346b3cf60865e782c6
-  - enabled: 1
-    path: Assets/Scenes/Spweedrun Level.unity
-    guid: ef797c00412930347b278ff01ffea95d
-  - enabled: 1
     path: Assets/Scenes/Main Menu.unity
     guid: f2dff846673e50442bf59ef0bace187c
   - enabled: 1
@@ -63,6 +54,15 @@ EditorBuildSettings:
     path: Assets/Scenes/You Win.unity
     guid: 1b22c7d6a8ce9e74dad5417b8000cd44
   - enabled: 1
-    path: Assets/Scenes/Get Scammed.unity
-    guid: 5caab692795e2e245949ea82d26023ff
+    path: Assets/Scenes/Settings.unity
+    guid: ef3dddb94a340f24eb1b31585b24fbef
+  - enabled: 1
+    path: Assets/Scenes/Level Selection.unity
+    guid: 55c707bda8ef5f346b3cf60865e782c6
+  - enabled: 1
+    path: Assets/Scenes/Speedrun Level.unity
+    guid: ef797c00412930347b278ff01ffea95d
+  - enabled: 1
+    path: Assets/Scenes/Credit Screen.unity
+    guid: 0d6d92e548f522d4ea7f152f4fb3d27d
   m_configObjects: {}

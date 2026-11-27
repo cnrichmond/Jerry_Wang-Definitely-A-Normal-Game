@@ -4,7 +4,7 @@ using UnityEngine;
 
 
 
-public class GlobalClickSound : MonoBehaviour
+public class ButtonSound : MonoBehaviour
 {
     public AudioSource audioSource;
     public AudioClip clickSound;

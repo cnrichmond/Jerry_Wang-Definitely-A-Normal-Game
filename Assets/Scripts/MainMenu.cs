@@ -5,19 +5,14 @@ using UnityEngine.SceneManagement;
 
 public class MainMenu : MonoBehaviour
 {
-    public void OnMouseDown()
+    public int levelReached = 4;
+    public void OnMouseDown(int level)
     {
-        SceneManager.LoadScene(3);
+        SceneManager.LoadScene(level);
     }
-    // Start is called before the first frame update
-    void Start()
+   
+    public void SaveLevelOnSkip()
     {
-        
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-        
+        PlayerPrefs.SetInt("levelReached", levelReached);
     }
 }

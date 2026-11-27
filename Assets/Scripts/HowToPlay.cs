@@ -4,19 +4,9 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 public class HowToPlay : MonoBehaviour
 {
-    public void OnMouseDown()
+    public void OnMouseDown(int level)
     {
-        SceneManager.LoadScene(4);
+        SceneManager.LoadScene(level);
     }
-    // Start is called before the first frame update
-    void Start()
-    {
-        
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
+ 
 }
